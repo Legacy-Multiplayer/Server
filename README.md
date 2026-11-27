@@ -14,7 +14,6 @@ small Lua examples. Download a package from [Releases](https://github.com/Legacy
 
 These are 32-bit builds. A 64-bit operating system must support running x86
 programs. Linux ARM and Alpine/musl are not supported by this package.
-Use a matching current Legacy client.
 
 ## Windows
 
@@ -54,10 +53,7 @@ CentOS, RHEL, Rocky Linux and AlmaLinux:
 sudo dnf install glibc.i686
 ```
 
-Older CentOS installations use `yum` instead of `dnf`. Distribution names alone
-do not guarantee compatibility: x86 support and the required runtime must be
-available. The Linux package uses a glibc 2.17 baseline and bundles its C++
-runtime into the binaries.
+Older CentOS installations use `yum` instead of `dnf`.
 
 ## Configuration
 
@@ -84,7 +80,6 @@ includes/
 assets/
 resources/
 README.md
-THIRD-PARTY-NOTICES.txt
 ```
 
 The `main` setting selects `main/main.lua`. Its callbacks configure daytime,
@@ -99,16 +94,8 @@ Custom downloadable files belong in `assets/`; resource files used by your
 scripts belong in `resources/`. Native addon binaries go in `addons/` and
 are discovered automatically at startup.
 
-Server collision datasets, custom models and third-party plugins are not
-included. The starter scripts use the original GTA map and need no collision
-dataset. All 20 built-in addons are included; loading an addon does not supply
-extra data required by a feature such as server-side world raycasts.
-
 ## Updating
 
 Stop the server and back up your configuration, scripts and content. Replace
 the executable and all built-in addons together. Keep your own `setup.json`
 and script folders rather than overwriting them with the starter examples.
-
-Only this README is stored in the public repository. The complete packages
-are release attachments; server and addon C++ source remains private.
