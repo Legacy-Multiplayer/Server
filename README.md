@@ -101,7 +101,7 @@ integrated terminal provides the `lmp` command:
 
 ```text
 lmp init
-lmp install owner/repository:1.0.0
+lmp install Legacy-Multiplayer/GPS:v1.0.3
 lmp run
 ```
 
