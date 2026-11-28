@@ -94,7 +94,26 @@ Custom downloadable files belong in `assets/`; resource files used by your
 scripts belong in `resources/`. Native addon binaries go in `addons/` and
 are discovered automatically at startup.
 
-## Updating
+## Lua Integration and LMP
+
+Open the server folder in VS Code with Lua Integration installed. A new
+integrated terminal provides the `lmp` command:
+
+```text
+lmp init
+lmp install owner/repository:1.0.0
+lmp run
+```
+
+Use published package versions. `lmp run` starts the server with `--nogui`;
+`lmp stop` stops that managed instance. Add `--watch` to restart after Lua edits.
+Use `--platform linux` or `--platform both` when preparing addon files for a
+Linux server. Settings, locks, cache and editor definitions stay inside `.lmp/`.
+
+Custom addons can ship generated function signatures for autocomplete. Lua
+includes expose their functions through `require` and source annotations.
+
+## Updating server files
 
 Stop the server and back up your configuration, scripts and content. Replace
 the executable and all built-in addons together. Keep your own `setup.json`
