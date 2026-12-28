@@ -8,9 +8,9 @@ small Lua examples. Download a package from [Releases](https://github.com/Legacy
 
 | Package | Platform |
 | --- | --- |
-| [Legacy-Server-Windows-x86.zip](https://github.com/Legacy-Multiplayer/Server/releases/download/v1.0.2/Legacy-Server-Windows-x86.zip) | Windows x86, including the graphical server manager |
-| [Legacy-Server-Linux-x86.tar.xz](https://github.com/Legacy-Multiplayer/Server/releases/download/v1.0.2/Legacy-Server-Linux-x86.tar.xz) | Linux x86 with glibc 2.17 or newer |
-| [SHA256SUMS](https://github.com/Legacy-Multiplayer/Server/releases/download/v1.0.2/SHA256SUMS) | Checksums for both downloads |
+| [Legacy-Server-Windows-x86.zip](https://github.com/Legacy-Multiplayer/Server/releases/download/v1.0.3/Legacy-Server-Windows-x86.zip) | Windows x86, including the graphical server manager |
+| [Legacy-Server-Linux-x86.tar.xz](https://github.com/Legacy-Multiplayer/Server/releases/download/v1.0.3/Legacy-Server-Linux-x86.tar.xz) | Linux x86 with glibc 2.17 or newer |
+| [SHA256SUMS](https://github.com/Legacy-Multiplayer/Server/releases/download/v1.0.3/SHA256SUMS) | Checksums for both downloads |
 
 These are 32-bit builds. A 64-bit operating system must support running x86
 programs. Linux ARM and Alpine/musl are not supported by this package.
@@ -96,7 +96,7 @@ are discovered automatically at startup.
 
 ## Lua Integration and LMP
 
-The full [Lua Integration and LMP reference](https://github.com/Legacy-Multiplayer/Server/releases/download/v1.0.2/Lua-Integration-and-LMP.md) is also included in the package's `docs/` folder.
+The full [Lua Integration and LMP reference](https://github.com/Legacy-Multiplayer/Server/releases/download/v1.0.3/Lua-Integration-and-LMP.md) is also included in the package's `docs/` folder.
 
 Open the server folder in VS Code with Lua Integration installed. A new
 integrated terminal provides the `lmp` command:
